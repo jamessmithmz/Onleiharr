@@ -1,0 +1,19 @@
+services:
+  onleiharr-dev:
+    build:
+      context: .
+      dockerfile: .devcontainer/Dockerfile
+
+    container_name: onleiharr-dev
+
+    working_dir: /workspace
+
+    volumes:
+      - .:/workspace
+
+    stdin_open: true
+    tty: true
+
+    environment:
+      PYTHONUNBUFFERED: "1"
+      PYTHONDONTWRITEBYTECODE: "1"
